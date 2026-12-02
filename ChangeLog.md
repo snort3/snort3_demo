@@ -1,3 +1,8 @@
+2026-12-01: 3.13.3.0
+
+* http_inspect: update test to show max brotli decompressors config option
+* tests: update verbose startup test for max_request_body_size
+
 2026-11-04: 3.13.2.0
 
 * rna: update mac last_seen time when traffic is seen
